@@ -1,0 +1,11 @@
+{
+  "name": "PySpark Container",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "pyspark",
+  "workspaceFolder": "/workspace",
+  "extensions": [
+    "ms-python.python",
+    "ms-toolsai.jupyter"
+  ],
+  "remoteUser": "root"
+}

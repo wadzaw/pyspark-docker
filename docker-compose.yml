@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  pyspark:
+    build: .
+    container_name: pyspark-container
+    volumes:
+      - .:/workspace       # mount current folder
+    #ports:
+    #  - "8888:8888"        # for Jupyter Notebook
+    stdin_open: true
+    tty: true
